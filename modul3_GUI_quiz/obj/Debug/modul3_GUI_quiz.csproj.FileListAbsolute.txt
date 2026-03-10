@@ -1,0 +1,10 @@
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\bin\Debug\modul3_GUI_quiz.exe.config
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\bin\Debug\modul3_GUI_quiz.exe
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\bin\Debug\modul3_GUI_quiz.pdb
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.csproj.AssemblyReference.cache
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.Form1.resources
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.Properties.Resources.resources
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.csproj.GenerateResource.cache
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.csproj.CoreCompileInputs.cache
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.exe
+E:\Kuliah\Semester_4\KPL\Praktikum\modul3_GUI_quiz\modul3_GUI_quiz\obj\Debug\modul3_GUI_quiz.pdb

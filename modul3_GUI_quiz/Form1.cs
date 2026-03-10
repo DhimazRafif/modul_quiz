@@ -16,5 +16,25 @@ namespace modul3_GUI_quiz
         {
             InitializeComponent();
         }
+
+        private void ans1_Click(object sender, EventArgs e)
+        {
+            hasil.Text = "Jawaban anda benar";
+        }
+
+        private void ans2_Click(object sender, EventArgs e)
+        {
+            hasil.Text = "Jawaban anda salah";
+        }
+
+        private void ans3_Click(object sender, EventArgs e)
+        {
+            hasil.Text = "Jawaban anda salah";
+        }
+
+        private void ans4_Click(object sender, EventArgs e)
+        {
+            hasil.Text = "Jawaban anda salah";
+        }
     }
 }

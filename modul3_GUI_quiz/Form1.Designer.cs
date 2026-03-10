@@ -28,34 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
+            this.Soal = new System.Windows.Forms.Label();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
+            this.hasil = new System.Windows.Forms.Label();
+            this.ans1 = new System.Windows.Forms.Button();
+            this.ans2 = new System.Windows.Forms.Button();
+            this.ans3 = new System.Windows.Forms.Button();
+            this.ans4 = new System.Windows.Forms.Button();
             this.tableLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
-            // label1
+            // Soal
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(179, 43);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(409, 16);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Pada bulan apakah ibadah puasa bagi umat Muslim dilaksanakan?";
+            this.Soal.AutoSize = true;
+            this.Soal.Location = new System.Drawing.Point(179, 43);
+            this.Soal.Name = "Soal";
+            this.Soal.Size = new System.Drawing.Size(409, 16);
+            this.Soal.TabIndex = 0;
+            this.Soal.Text = "Pada bulan apakah ibadah puasa bagi umat Muslim dilaksanakan?";
             // 
             // tableLayoutPanel1
             // 
             this.tableLayoutPanel1.ColumnCount = 2;
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.Controls.Add(this.button1, 0, 0);
-            this.tableLayoutPanel1.Controls.Add(this.button2, 1, 0);
-            this.tableLayoutPanel1.Controls.Add(this.button3, 0, 1);
-            this.tableLayoutPanel1.Controls.Add(this.button4, 1, 1);
+            this.tableLayoutPanel1.Controls.Add(this.ans1, 0, 0);
+            this.tableLayoutPanel1.Controls.Add(this.ans2, 1, 0);
+            this.tableLayoutPanel1.Controls.Add(this.ans3, 0, 1);
+            this.tableLayoutPanel1.Controls.Add(this.ans4, 1, 1);
             this.tableLayoutPanel1.Location = new System.Drawing.Point(256, 116);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 2;
@@ -64,59 +64,63 @@
             this.tableLayoutPanel1.Size = new System.Drawing.Size(264, 176);
             this.tableLayoutPanel1.TabIndex = 1;
             // 
-            // label2
+            // hasil
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(341, 350);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(76, 16);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Keterangan";
+            this.hasil.AutoSize = true;
+            this.hasil.Location = new System.Drawing.Point(341, 350);
+            this.hasil.Name = "hasil";
+            this.hasil.Size = new System.Drawing.Size(76, 16);
+            this.hasil.TabIndex = 2;
+            this.hasil.Text = "Keterangan";
             // 
-            // button1
+            // ans1
             // 
-            this.button1.Location = new System.Drawing.Point(3, 3);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(126, 82);
-            this.button1.TabIndex = 0;
-            this.button1.Text = "A. Ramadhan";
-            this.button1.UseVisualStyleBackColor = true;
+            this.ans1.Location = new System.Drawing.Point(3, 3);
+            this.ans1.Name = "ans1";
+            this.ans1.Size = new System.Drawing.Size(126, 82);
+            this.ans1.TabIndex = 0;
+            this.ans1.Text = "A. Ramadhan";
+            this.ans1.UseVisualStyleBackColor = true;
+            this.ans1.Click += new System.EventHandler(this.ans1_Click);
             // 
-            // button2
+            // ans2
             // 
-            this.button2.Location = new System.Drawing.Point(135, 3);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(126, 82);
-            this.button2.TabIndex = 1;
-            this.button2.Text = "B. Desember";
-            this.button2.UseVisualStyleBackColor = true;
+            this.ans2.Location = new System.Drawing.Point(135, 3);
+            this.ans2.Name = "ans2";
+            this.ans2.Size = new System.Drawing.Size(126, 82);
+            this.ans2.TabIndex = 1;
+            this.ans2.Text = "B. Desember";
+            this.ans2.UseVisualStyleBackColor = true;
+            this.ans2.Click += new System.EventHandler(this.ans2_Click);
             // 
-            // button3
+            // ans3
             // 
-            this.button3.Location = new System.Drawing.Point(3, 91);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(126, 82);
-            this.button3.TabIndex = 2;
-            this.button3.Text = "C. Muharram";
-            this.button3.UseVisualStyleBackColor = true;
+            this.ans3.Location = new System.Drawing.Point(3, 91);
+            this.ans3.Name = "ans3";
+            this.ans3.Size = new System.Drawing.Size(126, 82);
+            this.ans3.TabIndex = 2;
+            this.ans3.Text = "C. Muharram";
+            this.ans3.UseVisualStyleBackColor = true;
+            this.ans3.Click += new System.EventHandler(this.ans3_Click);
             // 
-            // button4
+            // ans4
             // 
-            this.button4.Location = new System.Drawing.Point(135, 91);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(126, 82);
-            this.button4.TabIndex = 3;
-            this.button4.Text = "D. Rabi\'ul Awal";
-            this.button4.UseVisualStyleBackColor = true;
+            this.ans4.Location = new System.Drawing.Point(135, 91);
+            this.ans4.Name = "ans4";
+            this.ans4.Size = new System.Drawing.Size(126, 82);
+            this.ans4.TabIndex = 3;
+            this.ans4.Text = "D. Rabi\'ul Awal";
+            this.ans4.UseVisualStyleBackColor = true;
+            this.ans4.Click += new System.EventHandler(this.ans4_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(751, 409);
-            this.Controls.Add(this.label2);
+            this.Controls.Add(this.hasil);
             this.Controls.Add(this.tableLayoutPanel1);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.Soal);
             this.Name = "Form1";
             this.Text = "Form1";
             this.tableLayoutPanel1.ResumeLayout(false);
@@ -127,13 +131,13 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label Soal;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
-        private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button ans1;
+        private System.Windows.Forms.Button ans2;
+        private System.Windows.Forms.Button ans3;
+        private System.Windows.Forms.Button ans4;
+        private System.Windows.Forms.Label hasil;
     }
 }
 
